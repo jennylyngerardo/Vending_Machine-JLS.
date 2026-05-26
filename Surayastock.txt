@@ -1,0 +1,5 @@
+Milk 28 5
+Tea 22 5
+Burger 60 5
+Fries 55 5
+Pizza 75 5

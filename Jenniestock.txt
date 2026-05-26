@@ -1,0 +1,5 @@
+Water 15 5
+Biscuit 18 5
+Coffee 40 5
+Noodles 50 5
+Sandwich 45 5

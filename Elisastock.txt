@@ -1,0 +1,5 @@
+Coke 35 5
+Chips 25 5
+Bread 20 5
+Juice 30 5
+Candy 10 5
